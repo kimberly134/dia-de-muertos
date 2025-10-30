@@ -1,0 +1,157 @@
+/* ======== CONFIGURACIÓN GENERAL ======== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', 'Trebuchet MS', sans-serif;
+    background-color: #fef9ef;
+    color: #333;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* ======== ENCABEZADO ======== */
+header {
+    background: linear-gradient(90deg, #cb00e6, #a106c0);
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    letter-spacing: 1px;
+}
+
+header h2 {
+    font-weight: 400;
+    margin-top: 5px;
+}
+
+header nav {
+    margin-top: 15px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #fff8e7;
+    text-decoration: underline;
+}
+
+/* ======== SECCIONES ======== */
+section {
+    background-color: #fff;
+    padding: 30px;
+    margin: 25px auto;
+    width: 90%;
+    max-width: 1000px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+h2 {
+    color: #000000;
+    border-bottom: 3px solid #000000;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* ======== GALERÍA ======== */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.galeria img {
+    width: 300px;
+    border-radius: 12px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    object-fit: cover;
+}
+
+.galeria img:hover {
+    transform: scale(1.06);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* ======== TABLA ======== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 0.95em;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+table th {
+    background-color: #cc0e57;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+table tr:nth-child(even) {
+    background-color: #fff5e1;
+}
+
+table tr:hover {
+    background-color: #ffe2b3;
+    transition: background-color 0.3s ease;
+}
+
+/* ======== ENLACES ======== */
+a {
+    color: #c0392b;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #e65c00;
+}
+
+/* ======== PIE DE PÁGINA ======== */
+footer {
+    text-align: center;
+    background: linear-gradient(90deg, #f312e8, #aa11a3);
+    color: white;
+    padding: 20px;
+    font-size: 0.95em;
+    margin-top: 30px;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.15);
+}
+
+footer a {
+    color: #fff;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #ffe9c6;
+}
